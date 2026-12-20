@@ -2,6 +2,10 @@
 
 A web application that allows users to compare features across different BMW car models using data from bimmer.work.
 
+## Web app
+
+https://bmw-feature-comparator.upliftingconch1.chatgpt.site/
+
 ## User wiki
 
 https://github.com/ladovina/bmw_feature_comparator/wiki
